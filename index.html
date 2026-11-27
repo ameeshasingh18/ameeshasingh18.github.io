@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ameesha Singh | AI Engineer</title>
+<style>
+:root{color-scheme:light;--bg:#fbfaf7;--card:#fff;--ink:#1c1b19;--mute:#6b675f;--line:#e8e4db;--acc:#c2410c;--accbg:#fff1e8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:860px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:22px;justify-content:flex-end;padding:22px 0;font-size:14px}
+nav a{color:var(--mute);text-decoration:none}nav a:hover{color:var(--acc)}
+header{padding:40px 0 56px}
+.tag{display:inline-block;background:var(--accbg);color:var(--acc);font-size:13px;font-weight:600;padding:4px 12px;border-radius:99px}
+h1{font-size:clamp(38px,8vw,64px);line-height:1.05;margin:18px 0 14px;letter-spacing:-.03em}
+.lead{font-size:19px;color:var(--mute);max-width:640px;margin:0 0 26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;margin:0 8px 8px 0}
+.p{background:var(--ink);color:#fff}.s{border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:34px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stat b{display:block;font-size:30px;color:var(--acc);letter-spacing:-.02em}.stat span{font-size:14px;color:var(--mute)}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:var(--acc);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:16px}
+.card h3{margin:0 0 4px;font-size:21px;letter-spacing:-.01em}
+.meta{color:var(--mute);font-size:14px;margin:0 0 12px}
+ul{margin:10px 0 0;padding-left:20px}li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chips span{font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 11px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.grid .card{margin:0}.grid h3{font-size:16px;margin-bottom:10px}
+a.l{color:var(--acc);font-weight:600;text-decoration:none}a.l:hover{text-decoration:underline}
+footer{padding:40px 0 60px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><a href="#work">Projects</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+<span class="tag">AI Engineer · Bengaluru</span>
+<h1>Ameesha Singh</h1>
+<p class="lead">I build agentic AI systems and production software. Two years shipping Java, React and Python at Wipro for Ericsson, plus Claude API agents with tool use and RAG, deployed as Dockerized services.</p>
+<a class="btn p" href="https://github.com/ameeshasingh18">GitHub</a><a class="btn s" href="https://linkedin.com/in/ameesha-singh-ba4147213">LinkedIn</a><a class="btn s" href="mailto:ameeshasingh18@gmail.com">Email me</a>
+<div class="stats">
+<div class="stat"><b>90+</b><span>automated test cases owned</span></div>
+<div class="stat"><b>14</b><span>teams using my framework daily</span></div>
+<div class="stat"><b>98%</b><span>reporting latency cut</span></div>
+<div class="stat"><b>3 days</b><span>manual cycle eliminated per sprint</span></div>
+</div>
+</header>
+
+<section id="work">
+<h2>Projects</h2>
+<div class="card">
+<h3>Charcha AI Matcher</h3>
+<p class="meta">Agentic AI system · <a class="l" href="https://github.com/ameeshasingh18/charcha-ai-matcher">github.com/ameeshasingh18/charcha-ai-matcher</a></p>
+<ul>
+<li>Claude tool-use agent that turns free-text briefs into ranked, evidence-grounded shortlists using embedding-based semantic search (RAG).</li>
+<li>Constrained by design so the agent cannot return unverified results.</li>
+<li>Built for cost and reliability: model tiering, prompt caching, per-request token and cost accounting, and a mock-mode test harness.</li>
+<li>Shipped as a Dockerized FastAPI service.</li>
+</ul>
+<div class="chips"><span>Anthropic Claude API</span><span>RAG</span><span>Embeddings</span><span>FastAPI</span><span>Docker</span></div>
+</div>
+<div class="card">
+<h3>Speaker Diarisation System</h3>
+<p class="meta">NLP · Unsupervised learning</p>
+<ul>
+<li>MFCC feature extraction, neural embeddings and agglomerative clustering to separate speakers in multi-speaker audio.</li>
+<li>Benchmarked with Diarisation Error Rate (DER).</li>
+</ul>
+<div class="chips"><span>MFCC</span><span>Neural embeddings</span><span>Clustering</span><span>Python</span></div>
+</div>
+</section>
+
+<section id="exp">
+<h2>Experience</h2>
+<div class="card">
+<h3>Software Developer, Wipro (client: Ericsson)</h3>
+<p class="meta">Bengaluru · July 2025 to present</p>
+<ul>
+<li>Designed, built and own a Java/Spring Boot test automation framework: 90+ test cases across 20+ distributed network nodes, used daily by 14 operations teams.</li>
+<li>Built a React.js dashboard that tracks data loss during file collection across nodes, exposing a previously invisible failure mode.</li>
+<li>Automated data ingestion pipelines that cut reporting latency by 98%, from hours to minutes, across multiple geographies.</li>
+<li>Wired automation into Jenkins CI/CD within Agile sprints, added SFTP/HTTP protocol testing, and administered Linux systems.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Data Analyst Intern, NLP &amp; Speech Analytics, CRMNEXT</h3>
+<p class="meta">Noida · July to September 2023</p>
+<ul><li>Built a production-ready speaker diarisation model with deep neural networks and spectral clustering for enterprise call-centre audio.</li><li>Documented full ML project lifecycles for business stakeholders.</li></ul>
+</div>
+<div class="card">
+<h3>Data Analyst Intern, Predictive Modelling, Tata Steel</h3>
+<p class="meta">Jamshedpur · June to August 2022</p>
+<ul><li>Built and evaluated Decision Tree and Random Forest models in Scikit-learn, comparing train-test accuracy across algorithms.</li></ul>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>AI / LLM</h3><div class="chips" style="margin:0"><span>Claude API</span><span>Tool use</span><span>RAG</span><span>Embeddings</span><span>Agentic workflows</span><span>Prompt engineering</span><span>LangChain</span><span>LlamaIndex</span><span>Hugging Face</span></div></div>
+<div class="card"><h3>ML &amp; Data</h3><div class="chips" style="margin:0"><span>Scikit-learn</span><span>TensorFlow / PyTorch</span><span>NLP</span><span>ASR</span><span>Pandas</span><span>NumPy</span><span>Tableau</span><span>Power BI</span></div></div>
+<div class="card"><h3>Engineering</h3><div class="chips" style="margin:0"><span>Python</span><span>Java</span><span>Spring Boot</span><span>FastAPI</span><span>React.js</span><span>SQL</span><span>JavaScript</span><span>Groovy</span></div></div>
+<div class="card"><h3>DevOps &amp; Cloud</h3><div class="chips" style="margin:0"><span>Docker</span><span>Jenkins CI/CD</span><span>Git</span><span>Linux</span><span>Azure</span><span>Agile / JIRA</span></div></div>
+</div>
+</section>
+
+<section>
+<h2>Education &amp; Certifications</h2>
+<div class="card">
+<h3>B.Tech, Computer Science &amp; Communication Engineering</h3>
+<p class="meta">KIIT, Odisha · 2020 to 2024 · CGPA 8.2 / 10</p>
+<ul>
+<li>Microsoft Certified: Develop Solutions for Microsoft Azure</li>
+<li>Deloitte Australia Data Analytics Job Simulation (Forage, 2025)</li>
+<li>BCG Strategy Consulting Job Simulation (Forage, 2025)</li>
+</ul>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="lead" style="font-size:18px">Open to AI Engineer roles. Let's talk.</p>
+<a class="btn p" href="mailto:ameeshasingh18@gmail.com">ameeshasingh18@gmail.com</a><a class="btn s" href="https://linkedin.com/in/ameesha-singh-ba4147213">LinkedIn</a><a class="btn s" href="https://github.com/ameeshasingh18">GitHub</a>
+</section>
+<footer>© Ameesha Singh · Bengaluru, India</footer>
+</div>
+</body>
+</html>
